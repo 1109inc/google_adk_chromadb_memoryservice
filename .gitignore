@@ -1,0 +1,6 @@
+.env
+__pycache__
+.adk
+.venv
+my_agent_session.db
+my_agent_memory

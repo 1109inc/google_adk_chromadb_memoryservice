@@ -1,0 +1,6 @@
+chromadb 
+google-adk
+google-genai
+fastapi
+uvicorn
+python-dotenv
